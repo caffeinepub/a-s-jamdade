@@ -1,0 +1,89 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 3,
+  "summary": "Loan application named 'A S Jamdade' with job loan, business loan, credit score checking, and EMI calculator features",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "imageRequirements": "## Required Images\n- Professional loan application hero banner with financial growth imagery (hero-banner.dim_1200x400.png)\n- Icon for job loan feature showing briefcase or professional theme (job-loan-icon.dim_128x128.png)\n- Icon for business loan feature showing storefront or business theme (business-loan-icon.dim_128x128.png)\n- Icon for credit score feature showing gauge or rating theme (credit-score-icon.dim_128x128.png)\n- Icon for EMI calculator feature showing calculator or chart theme (emi-calculator-icon.dim_128x128.png)",
+  "existing_features": [
+    {
+      "id": "feature-create-a-job-loan-application-form-that-collects-applicant-information-including-name-contact-details-employment-information-and-loan-amount-requested",
+      "title": "Create a job loan application form that collects applicant information including name, contact details, employment information, and loan amount requested",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-a-business-loan-application-form-that-collects-business-information-including-business-name-type-revenue-details-and-loan-amount-requested",
+      "title": "Create a business loan application form that collects business information including business name, type, revenue details, and loan amount requested",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-credit-score-checking-feature-that-allows-users-to-input-their-information-and-view-their-estimated-credit-score-range",
+      "title": "Implement a credit score checking feature that allows users to input their information and view their estimated credit score range",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-create-an-emi-calculator-tool-that-calculates-monthly-installments-based-on-loan-amount-interest-rate-and-tenure",
+      "title": "Create an EMI calculator tool that calculates monthly installments based on loan amount, interest rate, and tenure",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-display-contact-information-prominently-including-whatsapp-number-9284988698-for-user-inquiries",
+      "title": "Display contact information prominently including WhatsApp number 9284988698 for user inquiries",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-design-a-professional-trustworthy-visual-theme-for-the-loan-application-with-a-modern-financial-services-aesthetic-using-warm-professional-colors-and-clear-typography-that-conveys-credibility-and-accessibility",
+      "title": "Design a professional, trustworthy visual theme for the loan application with a modern, financial services aesthetic using warm, professional colors and clear typography that conveys credibility and accessibility",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-1",
+      "summary": "Job loan application feature",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-2",
+      "summary": "Business loan application feature",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-3",
+      "summary": "Credit score checking functionality",
+      "reqIds": [],
+      "status": "pending"
+    },
+    {
+      "id": "AR-4",
+      "summary": "EMI calculator feature",
+      "reqIds": [],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "A S Jamdade",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

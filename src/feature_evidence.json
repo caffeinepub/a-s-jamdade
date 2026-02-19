@@ -1,0 +1,122 @@
+{
+  "kind": "feature_evidence_report",
+  "features": [
+    {
+      "featureId": "feature-create-a-job-loan-application-form-that-collects-applicant-information-including-name-contact-details-employment-information-and-loan-amount-requested",
+      "featureTitle": "Create a job loan application form that collects applicant information including name, contact details, employment information, and loan amount requested",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/JobLoanPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-1"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-a-business-loan-application-form-that-collects-business-information-including-business-name-type-revenue-details-and-loan-amount-requested",
+      "featureTitle": "Create a business loan application form that collects business information including business name, type, revenue details, and loan amount requested",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/BusinessLoanPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-2"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-implement-a-credit-score-checking-feature-that-allows-users-to-input-their-information-and-view-their-estimated-credit-score-range",
+      "featureTitle": "Implement a credit score checking feature that allows users to input their information and view their estimated credit score range",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/CreditScorePage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-3"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-create-an-emi-calculator-tool-that-calculates-monthly-installments-based-on-loan-amount-interest-rate-and-tenure",
+      "featureTitle": "Create an EMI calculator tool that calculates monthly installments based on loan amount, interest rate, and tenure",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/pages/EMICalculatorPage.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-4"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-display-contact-information-prominently-including-whatsapp-number-9284988698-for-user-inquiries",
+      "featureTitle": "Display contact information prominently including WhatsApp number 9284988698 for user inquiries",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/components/ContactSection.tsx",
+        "frontend/src/components/Layout.tsx"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-5"
+      ],
+      "confidence": "high"
+    },
+    {
+      "featureId": "feature-design-a-professional-trustworthy-visual-theme-for-the-loan-application-with-a-modern-financial-services-aesthetic-using-warm-professional-colors-and-clear-typography-that-conveys-credibility-and-accessibility",
+      "featureTitle": "Design a professional, trustworthy visual theme for the loan application with a modern, financial services aesthetic using warm, professional colors and clear typography that conveys credibility and accessibility",
+      "files": [
+        "frontend/src/App.tsx",
+        "frontend/src/index.css",
+        "frontend/src/pages/HomePage.tsx",
+        "frontend/tailwind.config.js"
+      ],
+      "components": [
+        "core-infrastructure@1.0.2",
+        "shadcn-ui@1.0.0",
+        "build-template-react@1.0.0",
+        "initial-app@1.0.0",
+        "github-export-icp-cli@1.0.0"
+      ],
+      "testIds": [
+        "REQ-6"
+      ],
+      "confidence": "high"
+    }
+  ]
+}

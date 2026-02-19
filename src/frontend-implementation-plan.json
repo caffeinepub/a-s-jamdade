@@ -1,0 +1,159 @@
+{
+  "kind": "implementation_plan",
+  "version": "1.0",
+  "title": "A S Jamdade Loans - Frontend Implementation",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "summary": "Create job loan application form with personal, employment, and loan details",
+      "acceptanceCriteria": [
+        "Form includes fields for personal details (name, contact)",
+        "Form includes employment information fields",
+        "Form includes loan amount input",
+        "Form submission stores data in backend",
+        "User receives confirmation after submission"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/JobLoanPage.tsx",
+          "operation": "create",
+          "description": "Create job loan application page with form collecting applicant name, contact details, employment information, and loan amount. Wire form submission to backend.submitJobLoanApplication method. Display success confirmation after submission. Use the shadcn-ui component to support form elements. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for /job-loan pointing to JobLoanPage component. Wire the new page into the application routing structure."
+        }
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "summary": "Create business loan application form with business details and financial information",
+      "acceptanceCriteria": [
+        "Form includes business details fields",
+        "Form includes business type selection",
+        "Form includes revenue/financial information",
+        "Form includes loan amount input",
+        "Form submission stores data in backend",
+        "User receives confirmation after submission"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/BusinessLoanPage.tsx",
+          "operation": "create",
+          "description": "Create business loan application page with form collecting business name, business type (dropdown/select), revenue details, and loan amount. Wire form submission to backend.submitBusinessLoanApplication method. Display success confirmation after submission. Use the shadcn-ui component to support form elements and select inputs. Verify the component's usage instructions before implementing."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for /business-loan pointing to BusinessLoanPage component. Wire the new page into the application routing structure."
+        }
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "summary": "Implement credit score checking feature with assessment form and score display",
+      "acceptanceCriteria": [
+        "Form collects necessary information for credit assessment",
+        "System calculates and displays credit score range",
+        "Results are presented in a clear, user-friendly format",
+        "Credit score information is stored in backend"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/CreditScorePage.tsx",
+          "operation": "create",
+          "description": "Create credit score checking page with form collecting income (numeric), debt (numeric), and job history (text). Wire form submission to backend.checkCreditScore method. Display calculated credit score range in a user-friendly format with visual gauge or rating display. Use the shadcn-ui component to support form elements and result display. Verify the component's usage instructions before implementing. Reference the generated icon frontend/public/assets/generated/credit-score-icon.dim_128x128.png in the page layout."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for /credit-score pointing to CreditScorePage component. Wire the new page into the application routing structure."
+        }
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "summary": "Create EMI calculator with instant calculation and payment breakdown",
+      "acceptanceCriteria": [
+        "Calculator accepts loan amount input",
+        "Calculator accepts interest rate input",
+        "Calculator accepts loan tenure input",
+        "EMI amount is calculated and displayed instantly",
+        "Breakdown shows principal and interest components",
+        "Total payment amount is displayed"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/pages/EMICalculatorPage.tsx",
+          "operation": "create",
+          "description": "Create EMI calculator page with inputs for loan amount, interest rate (annual %), and tenure (months). Implement client-side EMI calculation using formula: EMI = P × r × (1 + r)^n / ((1 + r)^n - 1) where P is principal, r is monthly interest rate, n is number of months. Display EMI amount, total payment, total interest, and breakdown chart/table. Update calculations instantly on input change. Use the shadcn-ui component to support form elements and result display. Verify the component's usage instructions before implementing. Reference the generated icon frontend/public/assets/generated/emi-calculator-icon.dim_128x128.png in the page layout."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add route for /emi-calculator pointing to EMICalculatorPage component. Wire the new page into the application routing structure."
+        }
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "summary": "Display WhatsApp contact number 9284988698 prominently for user inquiries",
+      "acceptanceCriteria": [
+        "WhatsApp contact number 9284988698 is displayed",
+        "Contact information is easily accessible from main interface",
+        "Contact section is visually prominent"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/components/ContactSection.tsx",
+          "operation": "create",
+          "description": "Create contact section component displaying WhatsApp number 9284988698 prominently with WhatsApp icon and click-to-chat link (https://wa.me/919284988698). Make the contact information visually prominent with appropriate styling."
+        },
+        {
+          "path": "frontend/src/components/Layout.tsx",
+          "operation": "create",
+          "description": "Create layout component that wraps all pages and includes ContactSection in header or footer for easy access from all pages. Wire this layout to wrap page content in App.tsx routing."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Wrap all routes with Layout component to ensure ContactSection is accessible from all pages."
+        }
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "summary": "Design professional financial services theme with trustworthy aesthetic",
+      "acceptanceCriteria": [
+        "Visual design conveys trust and professionalism",
+        "Color scheme avoids blue/purple unless user requests it",
+        "Typography is clear and readable",
+        "Layout is organized and intuitive",
+        "Design is consistent across all pages"
+      ],
+      "file_operations": [
+        {
+          "path": "frontend/src/index.css",
+          "operation": "modify",
+          "description": "Update global styles with professional financial services theme. Use warm, professional color palette (earth tones, gold accents, deep greens) avoiding blue/purple. Set clear, readable typography with appropriate font families, sizes, and line heights for financial content. Ensure consistency with Tailwind CSS configuration."
+        },
+        {
+          "path": "frontend/tailwind.config.js",
+          "operation": "modify",
+          "description": "Configure Tailwind with custom color scheme for professional financial services aesthetic using warm colors (amber, emerald, slate). Define typography scale for clear readability. Set spacing and layout utilities for organized, intuitive interface design."
+        },
+        {
+          "path": "frontend/src/pages/HomePage.tsx",
+          "operation": "create",
+          "description": "Create homepage with hero section using the generated banner frontend/public/assets/generated/hero-banner.dim_1200x400.png. Display loan service cards for job loans (using frontend/public/assets/generated/job-loan-icon.dim_128x128.png), business loans (using frontend/public/assets/generated/business-loan-icon.dim_128x128.png), credit score check (using frontend/public/assets/generated/credit-score-icon.dim_128x128.png), and EMI calculator (using frontend/public/assets/generated/emi-calculator-icon.dim_128x128.png). Link each card to its respective page. Apply professional theme styling consistent with global design."
+        },
+        {
+          "path": "frontend/src/App.tsx",
+          "operation": "modify",
+          "description": "Add root route / pointing to HomePage component. Ensure HomePage is the default landing page when users access the application."
+        }
+      ]
+    }
+  ]
+}

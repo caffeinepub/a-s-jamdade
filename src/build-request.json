@@ -1,0 +1,146 @@
+{
+  "kind": "build_request",
+  "title": "Create loan application with job/business loans, credit score, and EMI calculator",
+  "projectName": "A S Jamdade Loans",
+  "priority": "normal",
+  "requirements": [
+    {
+      "id": "REQ-1",
+      "text": "Create a job loan application form that collects applicant information including name, contact details, employment information, and loan amount requested",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "job loan"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Form includes fields for personal details (name, contact)",
+        "Form includes employment information fields",
+        "Form includes loan amount input",
+        "Form submission stores data in backend",
+        "User receives confirmation after submission"
+      ]
+    },
+    {
+      "id": "REQ-2",
+      "text": "Create a business loan application form that collects business information including business name, type, revenue details, and loan amount requested",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "bignees loan"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Form includes business details fields",
+        "Form includes business type selection",
+        "Form includes revenue/financial information",
+        "Form includes loan amount input",
+        "Form submission stores data in backend",
+        "User receives confirmation after submission"
+      ]
+    },
+    {
+      "id": "REQ-3",
+      "text": "Implement a credit score checking feature that allows users to input their information and view their estimated credit score range",
+      "target": "both",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "civil score"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Form collects necessary information for credit assessment",
+        "System calculates and displays credit score range",
+        "Results are presented in a clear, user-friendly format",
+        "Credit score information is stored in backend"
+      ]
+    },
+    {
+      "id": "REQ-4",
+      "text": "Create an EMI calculator tool that calculates monthly installments based on loan amount, interest rate, and tenure",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "emi calculator"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Calculator accepts loan amount input",
+        "Calculator accepts interest rate input",
+        "Calculator accepts loan tenure input",
+        "EMI amount is calculated and displayed instantly",
+        "Breakdown shows principal and interest components",
+        "Total payment amount is displayed"
+      ]
+    },
+    {
+      "id": "REQ-5",
+      "text": "Display contact information prominently including WhatsApp number 9284988698 for user inquiries",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ],
+        "quotes": [
+          "whapp number 9284988698"
+        ]
+      },
+      "acceptanceCriteria": [
+        "WhatsApp contact number 9284988698 is displayed",
+        "Contact information is easily accessible from main interface",
+        "Contact section is visually prominent"
+      ]
+    },
+    {
+      "id": "REQ-6",
+      "text": "Design a professional, trustworthy visual theme for the loan application with a modern, financial services aesthetic using warm, professional colors and clear typography that conveys credibility and accessibility",
+      "target": "frontend",
+      "source": {
+        "messageIds": [
+          "msg-2"
+        ]
+      },
+      "acceptanceCriteria": [
+        "Visual design conveys trust and professionalism",
+        "Color scheme avoids blue/purple unless user requests it",
+        "Typography is clear and readable",
+        "Layout is organized and intuitive",
+        "Design is consistent across all pages"
+      ]
+    }
+  ],
+  "constraints": [
+    "Use Motoko for backend logic in single-actor architecture",
+    "Use React with TypeScript and Tailwind CSS for frontend",
+    "Do not modify immutable frontend paths (hooks, main.tsx, ui components)"
+  ],
+  "nonGoals": [
+    "Integration with external credit bureaus or real credit scoring APIs",
+    "Real-time SMS or WhatsApp API integration",
+    "Payment processing or actual loan disbursement",
+    "Integration with banking systems",
+    "KYC verification with government databases"
+  ],
+  "imageRequirements": {
+    "required": [
+      "Professional loan application hero banner with financial growth imagery (hero-banner.dim_1200x400.png)",
+      "Icon for job loan feature showing briefcase or professional theme (job-loan-icon.dim_128x128.png)",
+      "Icon for business loan feature showing storefront or business theme (business-loan-icon.dim_128x128.png)",
+      "Icon for credit score feature showing gauge or rating theme (credit-score-icon.dim_128x128.png)",
+      "Icon for EMI calculator feature showing calculator or chart theme (emi-calculator-icon.dim_128x128.png)"
+    ],
+    "edits": []
+  }
+}

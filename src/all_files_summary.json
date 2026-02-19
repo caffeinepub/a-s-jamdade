@@ -1,0 +1,22 @@
+{
+  "backend/main.mo": "Motoko actor defining job and business loan application types with submission/retrieval functions, plus a credit score calculation function based on income, debt, and job history.",
+  "feature_evidence.json": "Feature evidence report documenting five implemented features: job loan form, business loan form, credit score checker, EMI calculator, and contact information display with associated files and test IDs.",
+  "frontend-file-summaries.txt": "JSON-formatted summaries of 11 frontend files describing the React application structure, pages, components, hooks, and styling configuration for the loan application system.",
+  "frontend/index.css": "Tailwind CSS configuration with custom OKLCH color variables for light and dark modes, defining a warm professional color palette (amber/emerald tones) for the financial services theme.",
+  "frontend/index.html": "HTML entry point with viewport meta tag, page title 'A S Jamdade', root div, and module script loading main.tsx.",
+  "frontend/src/App.tsx": "TanStack Router configuration defining five routes (home, job loan, business loan, credit score, EMI calculator) wrapped in Layout component with router provider setup.",
+  "frontend/src/components/ContactSection.tsx": "Contact information component displaying phone (9284988698), email, location with icons, and prominent WhatsApp CTA button showing availability hours.",
+  "frontend/src/components/Layout.tsx": "Main layout component with sticky header navigation, mobile menu toggle, WhatsApp contact button, and footer containing ContactSection and attribution.",
+  "frontend/src/hooks/useActor.ts": "React Query hook managing backend actor creation with Internet Identity authentication, handling anonymous and authenticated actors with automatic query invalidation on identity changes.",
+  "frontend/src/hooks/useInternetIdentity.ts": "Provides React context and hooks for Internet Identity authentication on ICP, managing login state, identity persistence, and AuthClient lifecycle.",
+  "frontend/src/hooks/useQueries.ts": "Defines React Query hooks for fetching and submitting job/business loan applications and checking credit scores via the backend actor.",
+  "frontend/src/index.css": "Tailwind CSS configuration with custom CSS variables for light/dark theme colors, typography, and design tokens.",
+  "frontend/src/main.tsx": "Application entry point that renders the root component wrapped with QueryClientProvider and InternetIdentityProvider.",
+  "frontend/src/pages/BusinessLoanPage.tsx": "Form page for submitting business loan applications with fields for business name, type, revenue details, and loan amount, showing success confirmation on submission.",
+  "frontend/src/pages/CreditScorePage.tsx": "Interactive page for checking credit scores based on income, debt, and job history, displaying score with visual indicators and eligibility status.",
+  "frontend/src/pages/EMICalculatorPage.tsx": "EMI calculator tool with sliders for loan amount, interest rate, and tenure, displaying monthly EMI and breakdown of principal vs interest with visual charts.",
+  "frontend/src/pages/HomePage.tsx": "Main landing page component displaying hero section with financial growth messaging, call-to-action buttons for job and business loans, and a services grid showcasing four offerings (Job Loan, Business Loan, Credit Score Check, EMI Calculator) with navigation to respective pages.",
+  "frontend/src/pages/JobLoanPage.tsx": "Job loan application form page that collects applicant name, contact details, employment info, and loan amount, submits data to the backend actor, and displays a success confirmation before redirecting to homepage.",
+  "frontend/tailwind.config.js": "Tailwind CSS configuration with custom theme extensions including OKLCH color system for dark mode support, custom border radius variables, shadow utilities, font families (Inter/Poppins), and animation keyframes for accordion and fade effects.",
+  "project_state.json": "Project metadata tracking the 'A S Jamdade' loan application with six existing features (job loan, business loan, credit score, EMI calculator, contact display, and professional design theme) and four pending feature requests, plus image requirements for icons and hero banner."
+}

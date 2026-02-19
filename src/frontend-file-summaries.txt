@@ -1,0 +1,13 @@
+{
+  "frontend/src/App.tsx": "Main application component with TanStack Router setup, defining all routes (home, job loan, business loan, credit score, EMI calculator) wrapped in a Layout component.",
+  "frontend/src/components/Layout.tsx": "Layout wrapper component with responsive header navigation, mobile menu, WhatsApp contact button, and footer with contact section and attribution.",
+  "frontend/src/components/ContactSection.tsx": "Contact information component displaying phone, email, location details and prominent WhatsApp call-to-action button with availability hours.",
+  "frontend/src/pages/HomePage.tsx": "Landing page with hero section featuring banner image, service cards with icons linking to all loan services, and \"Why Choose\" section highlighting key benefits.",
+  "frontend/src/pages/JobLoanPage.tsx": "Job loan application form collecting applicant name, contact details, employment information, and loan amount with backend submission and success confirmation.",
+  "frontend/src/pages/BusinessLoanPage.tsx": "Business loan application form with business name, type dropdown, revenue details, and loan amount fields with backend submission and success state.",
+  "frontend/src/pages/CreditScorePage.tsx": "Credit score checking page with form for income, debt, and job history inputs, displaying calculated score with visual gauge, breakdown, and interpretation.",
+  "frontend/src/pages/EMICalculatorPage.tsx": "EMI calculator with interactive sliders for loan amount, interest rate, and tenure, showing real-time EMI calculation, payment breakdown, and visual charts.",
+  "frontend/src/hooks/useQueries.ts": "React Query hooks for backend operations including job loan applications, business loan applications, and credit score checking with proper state management.",
+  "frontend/src/index.css": "Global styles with warm, professional OKLCH color system (amber/emerald tones) for light and dark modes, custom font families (Inter, Poppins) for financial services aesthetic.",
+  "frontend/tailwind.config.js": "Tailwind configuration with extended color palette, custom border radius values, professional shadows, and font family definitions matching the financial services theme."
+}

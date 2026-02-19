@@ -1,2 +1,3 @@
-# a-s-jamdade
-Exported from Caffeine project: A S Jamdade
+## A S Jamdade
+
+To run app build and run docker image: `docker build -t app . docker run -it --network host app`
